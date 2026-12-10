@@ -7,6 +7,7 @@ import dmLuaIcon from './icons/lua.png';
 import dmKeysPlusIcon from './icons/keysPlus.png';
 
 const extensionUrl = "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/";
+const jokeUrlThing = "livetests_joke/";
 const legacyExtensionUrl = "https://gabsthecuriouskid.github.io/DinosaurModExtensions/";
 
 const menuItems = [
@@ -63,7 +64,7 @@ const menuItems = [
 const jokeMenuItems = [
     {
         name: 'Typable Tab Key',
-        extensionId: extensionUrl + 'typable-tab-character.js',
+        extensionId: extensionUrl + jokeUrlThing + 'typable-tab-character.js',
         iconURL: defaultExtensionIcon,
         description: 'This Extension was replaced by the Keys+ Extension. Gives the ability of typing the tab character.',
         extDeveloper: 'MrIncredibleMaker',
@@ -71,7 +72,7 @@ const jokeMenuItems = [
     },
     {
         name: 'Useless blocks',
-        extensionId: extensionUrl + 'Useless_Blocks.js',
+        extensionId: extensionUrl + jokeUrlThing + 'Useless_Blocks.js',
         iconURL: legacyExtensionUrl + 'images/Useless_Blocks.png',
         description: '',
         extDevHREF: {
@@ -82,7 +83,7 @@ const jokeMenuItems = [
     },
     {
         name: 'Dogs',
-        extensionId: extensionUrl + 'dogs.js',
+        extensionId: extensionUrl + jokeUrlThing + 'dogs.js',
         iconURL: defaultExtensionIcon,
         description: 'Blocks related to dogs.',
         featured: true,
@@ -91,7 +92,7 @@ const jokeMenuItems = [
     },
     {
         name: 'Functions and Tests',
-        extensionId: extensionUrl + 'jasmine.js',
+        extensionId: extensionUrl + jokeUrlThing + 'jasmine.js',
         iconURL: defaultExtensionIcon,
         description: '',
         featured: true,
@@ -99,9 +100,18 @@ const jokeMenuItems = [
         inspiredExt: 'Jasmine (JS Framework)',
         extDeveloper: 'MrIncredibleMaker'
     },
+    {
+        name: 'Third Options Theory',
+        extensionId: extensionUrl + jokeUrlThing + 'third-options-theory.js',
+        iconURL: defaultExtensionIcon,
+        description: '',
+        featured: true,
+        disabled: true,
+        extDeveloper: 'MrIncredibleMaker'
+    },
     /*{
         name: 'Dinosaurmod\'s test extension',
-        extensionId: extensionUrl + 'test.js',
+        extensionId: extensionUrl + jokeUrlThing + 'test.js',
         iconURL: defaultExtensionIcon,
         description: 'Dinosaurmod\'s own Test Extension to see what\'s possible or not. DON\'T USE THIS IN PRODUCTION as blocks can change and may corrupt your projects.',
         featured: true,

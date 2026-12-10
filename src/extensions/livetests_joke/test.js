@@ -229,6 +229,26 @@
                         color2: '#00000000',
                         color3: '#00000000'
                       },
+                      {
+                        opcode: 'inputsInline',
+                        text: 'inputsInline [SHOUT] [HI] and [AND] [BYE]',
+                        blockType: Scratch.BlockType.COMMAND,
+                        inputsInline: true,
+                        arguments: {
+                            SHOUT: {
+                                type: Scratch.ArgumentType.STRING,
+                            },
+                            HI: {
+                                type: Scratch.ArgumentType.STRING,
+                            },
+                            AND: {
+                                type: Scratch.ArgumentType.MATRIX,
+                            },
+                            BYE: {
+                                type: Scratch.ArgumentType.STRING,
+                            }
+                        },
+                      },
                 ],
                 menus: {
                     THIS: {
@@ -282,6 +302,9 @@
         }
         INVISIBLE5(args) {
             return args.INPUT
+        }
+        inputsInline(args) {
+            return "dave"
         }
     }
 
