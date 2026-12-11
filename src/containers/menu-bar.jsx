@@ -1,6 +1,4 @@
-import PropTypes from 'prop-types';
 import React from 'react';
-import {intlShape} from 'react-intl';
 
 import IntlMenuBar from '../components/menu-bar/menu-bar.jsx';
 
