@@ -8,12 +8,16 @@ module.exports = {
         filename: 'bundle.js',
         clean: true
     },
+    
     module: {
         rules: [
             {
                 test: /\.jsx?$/,
                 exclude: /node_modules/,
-                use: 'babel-loader'
+                use: 'babel-loader',
+                resolve: {
+                    fullySpecified: false
+                }
             },
             {
                 test: /\.css$/,
