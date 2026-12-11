@@ -26,10 +26,7 @@ jobs:
         with:
           node-version: '18'
 
-      - name: Install dependencies (React + Webpack)
-        run: |
-          npm install --save react react-dom
-          npm install --save-dev webpack webpack-cli webpack-dev-server html-webpack-plugin css-loader style-loader babel-loader @babel/core @babel/preset-env @babel/preset-react
+      - run: npm install
 
       - name: Build with Webpack
         run: npm run build
