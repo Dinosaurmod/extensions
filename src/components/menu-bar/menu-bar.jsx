@@ -1,7 +1,7 @@
 // import classNames from 'classnames';
 import PropTypes from 'prop-types';
 import React from 'react';
-import {injectIntl, intlShape} from 'react-intl';
+import {injectIntl} from 'react-intl';
 
 import moonIcon from './moon.svg';
 
@@ -27,7 +27,7 @@ const MenuBarComponent = function (props) {
 }
 
 MenuBarComponent.propTypes = {
-    intl: intlShape
+    intl: PropTypes.object
 };
 
 const IntlMenuBar = injectIntl(MenuBarComponent);

@@ -1,6 +1,5 @@
 import PropTypes from 'prop-types';
 import React from 'react';
-import {intlShape} from 'react-intl';
 import classNames from 'classnames';
 
 import LibraryItem from '../components/library-item/library-item.jsx';

@@ -1,6 +1,5 @@
 import PropTypes from 'prop-types';
 import React from 'react';
-import {intlShape} from 'react-intl';
 
 import IntlGap from '../components/gap/gap.jsx';
 
@@ -21,7 +20,7 @@ class Gap extends React.Component {
 
 Gap.propTypes = {
     size: PropTypes.string,
-    intl: intlShape
+    intl: PropTypes.object
 }
 
 export default Gap;

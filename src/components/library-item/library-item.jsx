@@ -1,4 +1,4 @@
-import {FormattedMessage, intlShape} from 'react-intl';
+import {FormattedMessage} from 'react-intl';
 import PropTypes from 'prop-types';
 import React from 'react';
 
@@ -272,7 +272,7 @@ class LibraryItemComponent extends React.PureComponent {
 
 
 LibraryItemComponent.propTypes = {
-    intl: intlShape,
+    intl: PropTypes.object,
     bluetoothRequired: PropTypes.bool,
     collaborator: PropTypes.string,
     extDeveloper: PropTypes.string,

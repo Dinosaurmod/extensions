@@ -2,7 +2,7 @@ import classNames from 'classnames';
 import omit from 'lodash.omit';
 import PropTypes from 'prop-types';
 import React from 'react';
-import {defineMessages, injectIntl, intlShape} from 'react-intl';
+import {defineMessages, injectIntl} from 'react-intl';
 
 import MenuBar from '../../containers/menu-bar.jsx';
 import ExtensionLibrary from '../../containers/extension-library.jsx';
@@ -43,7 +43,7 @@ const GUIComponent = props => {
 }
 
 GUIComponent.propTypes = {
-    intl: intlShape
+    intl: PropTypes.object
 }
 
 export default injectIntl(GUIComponent);

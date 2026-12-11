@@ -1,7 +1,7 @@
 import classNames from 'classnames';
 import PropTypes from 'prop-types';
 import React from 'react';
-import {defineMessages, injectIntl, intlShape} from 'react-intl';
+import {defineMessages, injectIntl} from 'react-intl';
 
 import './gap.css';
 
@@ -14,7 +14,7 @@ const GapComponent = function (props) {
 
 GapComponent.propTypes = {
     size: PropTypes.string,
-    intl: intlShape
+    intl: PropTypes.object
 };
 
 const IntlGap = injectIntl(GapComponent);
