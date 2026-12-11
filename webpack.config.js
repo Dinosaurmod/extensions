@@ -26,7 +26,10 @@ module.exports = {
         ],
     },
     resolve: {
-        extensions: ['.js', '.jsx', '.css', '.svg', '.png', '.jpg', '.ico', '.woff', '.woff2', '.eot', '.ttf', '.otf']
+        extensions: ['.js', '.jsx', '.css', '.svg', '.png', '.jpg', '.ico', '.woff', '.woff2', '.eot', '.ttf', '.otf'],
+        alias: {
+            'react-intl': path.resolve(__dirname, 'node_modules/react-intl/dist/react-intl.esm.js')
+        }
     },
     plugins: [
         new HtmlWebpackPlugin({
