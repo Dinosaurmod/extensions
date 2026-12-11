@@ -28,6 +28,14 @@ module.exports = {
     resolve: {
         extensions: ['.js', '.jsx', '.css', '.svg', '.png', '.jpg', '.ico', '.woff', '.woff2', '.eot', '.ttf', '.otf']
     },
+    optimization: {
+        splitChunks: {
+            chunks: 'all',
+            minChunks: 2,
+            minSize: 30000,
+            maxInitialRequests: 10
+        }
+    },
     plugins: [
         new HtmlWebpackPlugin({
             template: './index.html',
