@@ -105,7 +105,7 @@ const jokeMenuItems = [
         name: 'Third Options Theory',
         extensionId: extensionUrl + jokeUrlThing + 'third-options-theory.js',
         iconURL: dmThirdOptionTheoryIcon,
-        description: '[Beta] Play around with the new Vodee, Vetorix and Flansh functions aswell as Pleccative numbers!',
+        description: '[Beta] Play around with the new Vodee, Velorix and Flansh functions aswell as Pleccative numbers and K e i s!',
         featured: true,
         credits: ['Xeltalliv & AshimeeAlt (for Extension-Colors and Custom-Field-Types Code)'],
         inspiredExt: '@kittenfacerb from X (Twitter)',
