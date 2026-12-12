@@ -108,7 +108,7 @@ const jokeMenuItems = [
         description: '[Version 1.0] Play around with the new Vodee, Vetorix and Flansh functions aswell as Pleccative numbers!',
         featured: true,
         credits: ['Xeltalliv & AshimeeAlt'],
-        inspiredExt: '@kittenfacerb from X (Twitter)'
+        inspiredExt: '@kittenfacerb from X (Twitter)',
         extDeveloper: 'MrIncredibleMaker'
     },
     /*{
