@@ -5,6 +5,7 @@ import defaultExtensionIcon from './icons/placeholder.png';
 import dmPythonIcon from './icons/python.png';
 import dmLuaIcon from './icons/lua.png';
 import dmKeysPlusIcon from './icons/keysPlus.png';
+import dmThirdOptionTheoryIcon from './icons/thirdOptionTheory.png';
 
 const extensionUrl = "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/";
 const jokeUrlThing = "livetests_joke/";
@@ -103,10 +104,11 @@ const jokeMenuItems = [
     {
         name: 'Third Options Theory',
         extensionId: extensionUrl + jokeUrlThing + 'third-options-theory.js',
-        iconURL: defaultExtensionIcon,
-        description: '',
+        iconURL: dmThirdOptionTheoryIcon,
+        description: '[Version 1.0] Play around with the new Vodee, Vetorix and Flansh functions aswell as Pleccative numbers!',
         featured: true,
-        disabled: true,
+        credits: ['Xeltalliv & AshimeeAlt'],
+        inspiredExt: '@kittenfacerb from X (Twitter)'
         extDeveloper: 'MrIncredibleMaker'
     },
     /*{
