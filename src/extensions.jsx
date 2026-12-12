@@ -107,7 +107,7 @@ const jokeMenuItems = [
         iconURL: dmThirdOptionTheoryIcon,
         description: '[Version 1.0] Play around with the new Vodee, Vetorix and Flansh functions aswell as Pleccative numbers!',
         featured: true,
-        credits: ['Xeltalliv & AshimeeAlt'],
+        credits: ['Xeltalliv & AshimeeAlt (for Extension-Colors and Custom-Field-Types Code)'],
         inspiredExt: '@kittenfacerb from X (Twitter)',
         extDeveloper: 'MrIncredibleMaker'
     },
