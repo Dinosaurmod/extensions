@@ -101,6 +101,15 @@ const jokeMenuItems = [
         extDeveloper: 'MrIncredibleMaker'
     },
     {
+        name: 'Dinosaurs',
+        extensionId: extensionUrl + 'dinosaurs.js',
+        iconURL: defaultExtensionIcon,
+        description: 'Blocks related to dinosaurs.',
+        featured: true,
+        inspiredExt: 'G1nX\'s Cats Extension',
+        extDeveloper: 'amadoucdiop-sketch'
+    },
+    {
         name: 'Functions and Tests',
         extensionId: extensionUrl + jokeUrlThing + 'jasmine.js',
         iconURL: defaultExtensionIcon,
