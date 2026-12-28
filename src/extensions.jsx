@@ -5,6 +5,7 @@ import defaultExtensionIcon from './icons/placeholder.png';
 import dmPythonIcon from './icons/python.png';
 import dmLuaIcon from './icons/lua.png';
 import dmKeysPlusIcon from './icons/keysPlus.png';
+import alertsIcon from './icons/alerts.png';
 import dmThirdOptionTheoryIcon from './icons/thirdOptionTheory.png';
 
 const extensionUrl = "https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/";
@@ -58,6 +59,14 @@ const menuItems = [
         credits: ['Fengari'],
         extDeveloper: 'MrIncredibleMaker',
         internetConnectionRequired: true,
+        featured: true
+    },
+    {
+        name: 'Browser Alerts',
+        extensionId: extensionUrl + 'alerts.js',
+        iconURL: alertsIcon,
+        description: 'Adds custom browser alert popups and notifications.',
+        extDeveloper: 'panickj',
         featured: true
     },
 ];
